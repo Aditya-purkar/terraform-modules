@@ -1,0 +1,5 @@
+.terraform
+terraform.tfstate
+terraform.tfstate.backup
+terrakey-ec2
+terrakey-ec2.pub
